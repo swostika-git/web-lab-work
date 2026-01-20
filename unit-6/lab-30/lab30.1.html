@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Even/Odd Checker</title>
+  </head>
+  <body>
+    <h2>Even or Odd Checker</h2>
+    <input type="number" id="numberInput" placeholder="Enter a number" />
+    <button onclick="checkNumber()">Check</button>
+    <p id="resultDisplay"></p>
+
+    <script>
+      function checkNumber() {
+        const number = parseInt(document.getElementById("numberInput").value);
+        const resultElement = document.getElementById("resultDisplay");
+
+        if (isNaN(number)) {
+          resultElement.textContent = "Please enter a valid number";
+          resultElement.style.color = "red";
+        } else {
+          if (number % 2 === 0) {
+            resultElement.textContent = `${number} is an Even number`;
+            resultElement.style.color = "green";
+          } else {
+            resultElement.textContent = `${number} is an Odd number`;
+            resultElement.style.color = "blue";
+          }
+        }
+      }
+    </script>
+  </body>
+</html>
