@@ -1,0 +1,70 @@
+
+// Import partials
+@import 'variables';
+@import 'mixins';
+
+// Base styles with nesting
+body {
+    font-family: $font-family;
+    background: $light-color;
+    margin: 0;
+    padding: $spacing-md;
+    
+    .container {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+}
+
+// Header with nesting
+header {
+    background: $dark-color;
+    color: white;
+    padding: $spacing-lg;
+    text-align: center;
+    margin-bottom: $spacing-md;
+    
+    h1 {
+        margin: 0 0 $spacing-sm 0;
+    }
+    
+    p {
+        margin: 0;
+        opacity: 0.8;
+    }
+}
+
+// Content with nesting
+.content {
+    .card {
+        @include card;
+        
+        h2 {
+            color: $primary-color;
+            margin-bottom: $spacing-md;
+        }
+        
+        .primary-text {
+            color: $primary-color;
+            font-weight: bold;
+        }
+        
+        .secondary-text {
+            color: $secondary-color;
+            font-style: italic;
+        }
+        
+        // Button nesting
+        .btn {
+            margin-right: $spacing-sm;
+            
+            &-primary {
+                @include button($primary-color);
+            }
+            
+            &-secondary {
+                @include button($secondary-color);
+            }
+        }
+    }
+}
