@@ -1,0 +1,7 @@
+
+[
+    {"id": 1, "name": "Swostika", "roll": 35, "program": "BCSIT", "grade": "A"},
+    {"id": 2, "name": "Srijinna", "roll": 30, "program": "BCSIT", "grade": "A+"},
+    {"id": 3, "name": "Ram", "roll": 36, "program": "BCSIT", "grade": "A"},
+    {"id": 4, "name": "Hari", "roll": 3, "program": "BCSIT", "grade": "B+"}
+]
